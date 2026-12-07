@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or discuss DOCXLLM, please cite this specification and reference implementation."
+title: "DOCXLLM: Progressive Context Container for Large Language Models"
+type: software
+version: 1.0.0
+license: MIT
+url: "https://docxllm.com"
+authors:
+  - family-names: Gagatek
+    given-names: Rafał
+    email: rafal@docxllm.com
+keywords:
+  - context-engineering
+  - large-language-models
+  - open-packaging-conventions
+  - progressive-context-loading
+  - ai-agents

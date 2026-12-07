@@ -1,0 +1,13 @@
+{
+  "files": 81,
+  "payload_zip_bytes": 41683,
+  "uncompressed_bytes": 258340,
+  "bundle_bytes": 45794,
+  "utf8_bytes": {
+    "flat_all_text": 260205,
+    "l0": 951,
+    "l0_l1": 1022,
+    "l0_l1_one_source": 4160
+  },
+  "l0_byte_reduction_percent": 99.635
+}

@@ -1,0 +1,17 @@
+name: Host compatibility report
+description: Report reproducible DOCXLLM behavior on a specific host
+body:
+  - type: input
+    attributes:
+      label: Host, model/tool and date
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps, original byte access, validation result and files read
+      description: Use the public demo only; never submit private data or credentials.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Token accounting, if independently available
